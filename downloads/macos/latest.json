@@ -1,0 +1,15 @@
+{
+  "version": "v0.3.31-56701a2e98b4",
+  "packages": {
+    "sender": {
+      "name": "data-collector-sender-v0.3.31-macos-arm64-preview.zip",
+      "sha256": "813b91340293be7d9786792612e952c9a494fb8a8b86594eac4b5cbdd7990dcf",
+      "size": 13951972
+    },
+    "receiver": {
+      "name": "data-collector-receiver-v0.3.31-macos-arm64-preview.zip",
+      "sha256": "6ba8885215007424014ec45b0eb1e8c2eb304b9fd0e82f840fff7a6de6c9bed6",
+      "size": 13952009
+    }
+  }
+}
