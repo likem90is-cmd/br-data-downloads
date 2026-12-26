@@ -21,7 +21,6 @@ permissions:
 
 jobs:
   deploy:
-    if: hashFiles('index.html') != ''
     runs-on: ubuntu-latest
     timeout-minutes: 12
     environment:
