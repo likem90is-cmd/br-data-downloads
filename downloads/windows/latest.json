@@ -1,15 +1,15 @@
 {
-  "version": "v0.3.51",
+  "version": "v0.3.54",
   "packages": {
     "sender": {
-      "name": "data-collector-sender-v0.3.51-windows-x64-setup.exe",
-      "sha256": "c9a956998d6088aa4d55e3074bf21183f730f2f30d81fde6f59536f53975f859",
-      "size": 21614827
+      "name": "data-collector-sender-v0.3.54-windows-x64-setup.exe",
+      "sha256": "1295ca6294c8118f19cefc7f60c107ac7b5cf8cde03eb7e9fb8449cc436c596f",
+      "size": 21620508
     },
     "receiver": {
-      "name": "data-collector-receiver-v0.3.51-windows-x64-setup.exe",
-      "sha256": "d39f0dd459b3716b0b95ca4def3b905105ed8319d63e9c698a2972f5f53e9122",
-      "size": 21616536
+      "name": "data-collector-receiver-v0.3.54-windows-x64-setup.exe",
+      "sha256": "a220d23829147400024d33454a90aa69293b99122b03d100235ed87b9d2b65e0",
+      "size": 21625845
     }
   }
 }
